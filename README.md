@@ -17,14 +17,6 @@
 
 I am **mondmann**, a student developer focused on systems programming, reliable networks, privacy-respecting software, and open source.
 
-I prefer understanding how things work beneath the surface: memory, protocols, data structures, operating systems, and the decisions that make software dependable.
-
-- Building **Lantern**, a resilient messenger designed for unreliable or unavailable internet connections
-- Learning **Rust** for safe systems and network programming
-- Practising algorithms and competitive programming in **C++**
-- Using **Arch Linux** as my main development environment
-- Interested in networking, distributed systems, privacy, security, and developer tooling
-
 <br />
 
 ## 今 — Current direction
